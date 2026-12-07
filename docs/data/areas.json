@@ -1,0 +1,9 @@
+[
+  {
+    "id": "scottsdale",
+    "name": "Scottsdale, Arizona",
+    "count": 5600,
+    "boundary": true,
+    "licenses": true
+  }
+]
